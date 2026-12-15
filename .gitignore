@@ -1,0 +1,81 @@
+# ---- 依赖目录 ----
+node_modules/
+vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ---- 环境变量与密钥 ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+secrets.json
+config.local.*
+
+# ---- 日志 ----
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+pip-log.txt
+
+# ---- 编译产物与缓存 ----
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.pyc
+.cache/
+.pytest_cache/
+.mypy_cache/
+.temp/
+tmp/
+temp/
+
+# ---- 编辑器与 IDE ----
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+*.swp
+*.swo
+
+# ---- 操作系统生成文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---- 压缩包与备份 ----
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.bak
+*.orig
+*.rej
+
+# ---- 数据处理中间产物 ----
+*.partial
+*.tmp.wav
+preprocess/
+normalized/
+mel/
+dataset_cache/
