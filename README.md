@@ -8,7 +8,7 @@
 
 | 角色 | 目录 | 音频数量 | 音频体积 |
 | --- | --- | --- | --- |
-| 爱芮（Airi） | `Airi/72107/` | 76 | 36.32 MB |
+| 爱芮（Aria） | `Aria/72107/` | 76 | 36.32 MB |
 | 南宫（Nangong） | `Nangong/72107/` | 97 | 50.68 MB |
 | 千夏（Sunna） | `Sunna/72107/` | 108 | 53.00 MB |
 | 合计 | — | 281 | 约 140 MB |
@@ -25,7 +25,7 @@
 
 ```text
 zzz_voice/
-├── Airi/
+├── Aria/
 │   ├── 72107/                    # 爱芮音频，共 76 条
 │   └── 爱芮_72107.list           # 爱芮文本索引
 ├── Nangong/
@@ -91,7 +91,7 @@ import os
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 CHARACTERS = {
-    "Airi": ("Airi", "爱芮_72107.list"),
+    "Aria": ("Aria", "爱芮_72107.list"),
     "Nangong": ("Nangong", "南宫_72107.list"),
     "Sunna": ("Sunna", "千夏_72107.list"),
 }
@@ -135,7 +135,7 @@ if __name__ == "__main__":
 ```python
 import soundfile as sf
 
-audio, sample_rate = sf.read("Airi/72107/1006456212.wav", dtype="float32")
+audio, sample_rate = sf.read("Aria/72107/1006456212.wav", dtype="float32")
 print(audio.shape, sample_rate)   # (采样点数,) 48000
 ```
 
@@ -152,7 +152,7 @@ print(audio.shape, sample_rate)   # (采样点数,) 48000
 ```python
 import os
 
-for char_dir, list_name in [("Airi", "爱芮_72107.list"),
+for char_dir, list_name in [("Aria", "爱芮_72107.list"),
                             ("Nangong", "南宫_72107.list"),
                             ("Sunna", "千夏_72107.list")]:
     with open(os.path.join(char_dir, list_name), encoding="utf-8") as f:
